@@ -38,7 +38,7 @@ import urllib.request
 from pathlib import Path
 
 VERSION = "0.9.0"                # = SKILL.md version (a test keeps them equal)
-DEFAULT_SERVER = "__FLORA_SERVER__"          # replaced with the public address when served from /skill/install/flora.py
+DEFAULT_SERVER = "https://flora.groundrl.com"          # replaced with the public address when served from /skill/install/flora.py
 PREFIX = "/skill/v1"
 MAX_PHOTO_BYTES = 25 * 1024 * 1024
 SHRINK_SIDE = 1600             # the server keeps photos at this long side anyway; shrinking first only makes the upload faster
