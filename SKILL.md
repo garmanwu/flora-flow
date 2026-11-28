@@ -1,5 +1,18 @@
 ---
 name: flora-flow
+display_name: 花间搭配
+display_name_en: Flora Flow
+description_zh: 在花市拍几张摊位照片，从 973 件真人插花作品里找一件用得上你看中那束花、其余花材这几个摊上也买得到的参考作品，并在你的照片上框出要买的花。
+description_en: Snap a few photos at a flower market. It finds a reference arrangement among 973 real works that uses the flower you like and flowers sold at these stalls, and frames on your own photo the flowers to buy.
+examples_zh:
+  - "（发 3 张花市照片）这些花能怎么搭？"
+  - "第二张左边那桶粉色的，还要配什么花？"
+  - "想要高贵一点的感觉，不要白色"
+examples_en:
+  - "(send 3 photos of the stalls) What can I make with these flowers?"
+  - "The pink bucket on the left of photo 2: what else should I buy?"
+  - "Something elegant, and no white flowers"
+author: garmanwu
 description: Help a user at a flower market decide what to buy. From photos of the stalls it picks a reference arrangement from a curated gallery and frames, on the user's own photo, the flowers to buy for it. Use when the user shows photos of flowers for sale or asks what goes with a flower they like, what to buy, or how to combine what they see. Chinese triggers - 花市照片, 这个花配什么, 配什么花, 还要买什么花, 这些花怎么搭, 花艺参考, 插花参考, 花束搭配, 找搭配, 花间搭配, 买什么花, 帮我配花.
 version: 0.9.0
 metadata:
