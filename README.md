@@ -2,6 +2,10 @@
 
 在花市拍几张摊位照片发给 AI 助手，它从 973 件真人插花作品里找一件「用到你看中那束花、其余花材这几个摊上也买得到」的作品，回一张并排图：左边是你的照片，框出要买的花；右边是作品。另附一行说明和一个结果页链接（完整购买清单）。
 
+![花市照片和召回的参考作品](docs/showcase.jpg)
+
+<sub>真实运行结果（未修图）。左：华沙 Hala Mirowska 花市，照片 Cybularny / Wikimedia Commons，CC0；没说要哪束，系统先挑了最显眼的 ①（已和作品里的花对上），② 是要去买的红玫瑰。右：系统从图库召回的参考作品（作品图版权归原作者，仅作功能演示）。</sub>
+
 > **English.** An agent skill for flower markets. Send photos of the stalls; it picks a reference arrangement from a curated gallery of 973 works and frames, on your own photo, the flowers to buy for it. One side-by-side picture, one line of text and a link to the full shopping list. Works in WorkBuddy, Claude Code, Codex, OpenClaw and anything that runs `python3`; also speaks MCP.
 
 ## 安装
