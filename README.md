@@ -17,7 +17,7 @@ https://flora.groundrl.com/skill/install/REFERENCE.md
 需要 `python3`（3.8 起），不装任何依赖。验证：
 
 ```bash
-python3 scripts/flora.py --version   # flora-flow 0.9.0
+python3 scripts/flora.py --version   # flora-flow 0.9.1
 ```
 
 ## 怎么用
@@ -41,7 +41,7 @@ python3 scripts/flora.py --version   # flora-flow 0.9.0
 
 ## 版本
 
-当前 0.9.0：作品里的点缀花也会给出位置；「去买」的花如果认花把握不足，改标灰色虚线「品种待核」。
+当前 0.9.1（打包修正，功能同 0.9.0）：作品里的点缀花也会给出位置；「去买」的花如果认花把握不足，改标灰色虚线「品种待核」。
 
 ## 许可
 

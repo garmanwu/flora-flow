@@ -37,7 +37,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-VERSION = "0.9.0"                # = SKILL.md version (a test keeps them equal)
+VERSION = "0.9.1"                # = SKILL.md version (a test keeps them equal)
 DEFAULT_SERVER = "https://flora.groundrl.com"          # replaced with the public address when served from /skill/install/flora.py
 PREFIX = "/skill/v1"
 MAX_PHOTO_BYTES = 25 * 1024 * 1024

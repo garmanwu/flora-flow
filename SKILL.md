@@ -14,7 +14,7 @@ examples_en:
   - "Something elegant, and no white flowers"
 author: garmanwu
 description: Help a user at a flower market decide what to buy. From photos of the stalls it picks a reference arrangement from a curated gallery and frames, on the user's own photo, the flowers to buy for it. Use when the user shows photos of flowers for sale or asks what goes with a flower they like, what to buy, or how to combine what they see. Chinese triggers - 花市照片, 这个花配什么, 配什么花, 还要买什么花, 这些花怎么搭, 花艺参考, 插花参考, 花束搭配, 找搭配, 花间搭配, 买什么花, 帮我配花.
-version: 0.9.0
+version: 0.9.1
 metadata:
   openclaw:
     emoji: "💐"
